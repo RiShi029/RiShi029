@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rishi Shivhare</h1>
-<h3 align="center">AI engineer from India · Building with AI. Exploring the systems shaping our world.</h3>
+<h3 align="center">AI engineer from India.</h3>
 
 <p align="center">
   <a href="https://rishishivhare.com"><b>rishishivhare.com</b></a> ·
