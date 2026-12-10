@@ -8,7 +8,7 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=rishi029&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
-I design and ship end-to-end AI systems: LLM fine-tuning, document-to-data pipelines and research agents that cite and fact-check their sources, each with a live demo and measured results.
+I design, build and ship end-to-end AI systems: LLM fine-tuning, document-to-data pipelines and research agents that cite and fact-check their sources, each with a live demo and measured results.
 
 ### 🛠 Systems I've engineered
 
